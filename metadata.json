@@ -1,0 +1,6 @@
+{
+  "name": "RYN Marketing Agency",
+  "description": "Indian full-service digital marketing agency specializing in lead generation, social media management, video shoot and editing, AI video, UGC ad creation, graphic design, content creation, website development, and landing pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
